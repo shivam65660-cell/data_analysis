@@ -1,0 +1,15 @@
+<h2>Issues Found</h2>
+<ul>
+{% for i in issues %}
+<li>{{i}}</li>
+{% endfor %}
+</ul>
+
+<h2>Insights</h2>
+<ul>
+{% for i in insights %}
+<li>{{i}}</li>
+{% endfor %}
+</ul>
+
+<a href="/download/{{pdf}}">Download Report</a>
